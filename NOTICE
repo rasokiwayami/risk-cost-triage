@@ -1,0 +1,30 @@
+risk-cost-triage
+
+Adapted from Anthropic's operational risk-assessment skill:
+https://github.com/anthropics/knowledge-work-plugins/blob/4fa3cb92e2942d6594200fa8d2c800708e086072/operations/skills/risk-assessment/SKILL.md
+Upstream revision: 4fa3cb92e2942d6594200fa8d2c800708e086072
+Upstream SKILL.md SHA-256: 82e29810a762c396a56f92bbd5c5afd252f7a07c6be69a246c28f7b82c4086d9
+Upstream project: anthropics/knowledge-work-plugins
+License: Apache-2.0 (included in LICENSE).
+
+Modified on 2026-10-29 for a personal engineering risk/cost triage workflow.
+Changes: Japanese engineering scope; 1-10 frequency, harm, and total
+countermeasure-cost ratings; uncertainty and exposure handling; adopt,
+defer-for-observation, or reject decisions; maintenance, false-positive,
+legitimate-operation blocking, and introduced-defect costs.
+This is a locally adapted skill, not an official Anthropic skill release.
+
+Further modified on 2026-10-29: mandatory automatic use at the start of
+substantive work and before additional hardening/investigation/verification,
+explicit implicit-invocation metadata, a portable workflow-entry instruction,
+and instruction-only operation without host-specific runtime dependencies.
+
+Further modified on 2026-10-31: self-contained applicability boundaries,
+lightweight versus comparative decision paths, explicit evidence limits for
+effectiveness claims, decision cases, and a minimal optional host reference
+that avoids duplicating the skill's rules in global instructions.
+
+Further modified on 2026-10-31: scope-based stopping rules for fix loops and
+gap-filling work (required / severe / residual classification before per-item
+cost scoring, review round limit, two-consecutive-regression stop, residual
+reporting), trigger wording for mid-task findings, and decision cases 8-10.

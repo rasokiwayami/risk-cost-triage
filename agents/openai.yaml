@@ -1,0 +1,6 @@
+interface:
+  display_name: "対策の費用対効果"
+  short_description: "適用範囲と判断の深さを選び、失敗の損害と追加負担から必要な対策を決める"
+  default_prompt: "$risk-cost-triage で適用対象と必要な判断の深さを選び、頻度・損害・総コストと根拠から採否を決め、許可済みの作業を進めてください。"
+policy:
+  allow_implicit_invocation: true
